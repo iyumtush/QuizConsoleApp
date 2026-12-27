@@ -31,9 +31,11 @@ public class QuestionService {
            System.out.println("-----------------------------------------");
        }
 
+       int qNum = 0;
        for(int s : selection)
        {
-           System.out.println(s);
+    	   qNum++;
+           System.out.println("Given Answer for Q.No : "+qNum+" is : "+s);
 
         }
 
