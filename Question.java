@@ -8,15 +8,15 @@ public class Question
     private String op4;
     int correctAnswer;
 
-    public Question(int i, String string, String string2, String string3, String string4, String string5,
-            String string6) {
+    public Question(int i, String string, String string1, String string2, String string3,String string4,
+        int correctAnswer) {
         this.id = i;
         this.question = string;
-        this.op1 = string2;
-        this.op2 = string3;
-        this.op3 = string4;
-        this.op4 = string5;
-        this.correctAnswer = string6.equals("JDK ") ? 1 : string6.equals("JRE") ? 2 : string6.equals("JVM") ? 3 : 4;
+        this.op1 = string1;
+        this.op2 = string2;
+        this.op3 = string3;
+        this.op4 = string4;
+        this.correctAnswer = correctAnswer;
     }
 
     public int getId() {
@@ -73,6 +73,11 @@ public class Question
 
     public void setCorrectAnswer(int correctAnswer) {
         this.correctAnswer = correctAnswer;
+    }
+
+     public String toString()
+    {
+        return "Question No : "+id+"+\nQuestion : "+question+"\nOption 1 : "+op1+"\nOption 2 : "+op2+"\nOption 3 : "+op3+"\nOption 4 : "+op4;
     }
 
     
